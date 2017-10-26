@@ -20,10 +20,12 @@ A player is declared winner once there aren't any colonies or moving parties own
 
 ## Current development status
 Bacto currently supports Random matches with a given amount of neutral colonies, and Custom matches with preset maps.
+
 New maps and Races can be easily added following instructions provided in either /data/maps or /data/races.
 
 ## The future of Bacto
 An story mode would be the next big step for bacto, with RPG elements and boss battles.
+
 A more intelligent enemy AI isn't easy to implement, as it would need to consider every race attribute and plan in a smart way.
 
 ## How to run
@@ -31,5 +33,7 @@ Requires pygame and numpy to run. Simply run main.py.
 
 ## Music
 Original soundtrack composed and played by Franco Cruces Ayala.
+
 Soundcloud: https://soundcloud.com/franco-cruces
+
 YouTube: https://www.youtube.com/channel/UCgK_EnmLzWa9v8pANQfXsrg
